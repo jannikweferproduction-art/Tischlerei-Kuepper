@@ -1,8 +1,8 @@
 {
-  "name": "uwe-reinsch-holzbau",
+  "name": "tischlerei-kuepper",
   "version": "1.0.0",
   "private": true,
-  "description": "Website von Uwe Reinsch Holzbau - Zimmerei, Oldenburg",
+  "description": "Website von Tischlerei Küpper, Euskirchen-Wüschheim",
   "scripts": {
     "start": "npx --yes serve ."
   }
