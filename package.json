@@ -1,0 +1,9 @@
+{
+  "name": "uwe-reinsch-holzbau",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website von Uwe Reinsch Holzbau - Zimmerei, Oldenburg",
+  "scripts": {
+    "start": "npx --yes serve ."
+  }
+}
