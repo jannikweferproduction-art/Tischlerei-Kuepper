@@ -391,6 +391,8 @@ footer{background:linear-gradient(180deg, var(--bg-void), var(--bg-deep)); color
 .foot-grid a{color:var(--text-2); text-decoration:none; display:block; margin-bottom:6px; transition:color 0.15s ease;}
 .foot-grid a:hover{color:var(--orange);}
 .foot-bottom{padding-top:20px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+.foot-bottom a{color:var(--text-2); text-decoration:none; transition:color 0.15s ease;}
+.foot-bottom a:hover{color:var(--orange);}
 
 /* ---------- PROFILE / STECKBRIEF ---------- */
 .profile-card{
