@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.oldenburg-zimmerei.com/sitemap.xml
+Sitemap: https://www.tischlerei-kuepper.com/sitemap.xml
