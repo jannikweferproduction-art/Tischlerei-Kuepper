@@ -185,7 +185,7 @@ header{
   background:
     linear-gradient(90deg, rgba(18,13,9,0.9) 0%, rgba(18,13,9,0.68) 34%, rgba(18,13,9,0.28) 60%, rgba(18,13,9,0.08) 80%, rgba(18,13,9,0.03) 100%),
     linear-gradient(0deg, rgba(12,9,6,0.5), rgba(12,9,6,0.08) 40%),
-    url('workshop-bg.webp?v=1784149901') center/cover no-repeat;
+    url('workshop-bg.webp?v=1784847794') center/cover no-repeat;
 }
 .hero .wrap{
   position:relative; z-index:1;
